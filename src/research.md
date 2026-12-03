@@ -6,7 +6,7 @@ statement: >-
   I am an environmental economist who uses quasi-experimental and structural
   methods to identify the social costs (returns) of biodiversity losses (gains),
   particularly how ecological disturbances, such as wildlife diseases and
-  biological invasions, affect human well-being through trophical cascades.
+  biological invasions, affect human well-being through trophic cascades.
 book_chapters: >-
   *Case Study on Community Development in Protected Areas* (in Chinese), 2023.
   Beijing: China Forestry Publishing House. (Chapter 3, Chapter 5, Chapter 6)
